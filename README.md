@@ -59,11 +59,9 @@ Each risk includes a description, assets at risk, threat, vulnerability, existin
 ```
 datacom-cybersecurity-operations-simulation/
 ├── README.md
-├── deliverables/
-│   ├── Norbert_Endoh_Datacom_Task1_Security_Breach_Impact_Report.pdf
-│   └── Norbert_Endoh_Datacom_Task2_Risk_Assessment.pdf
-└── certificate/
-    └── Norbert_Endoh_Datacom_Cyber_Security_Operations_Certificate.pdf
+├── Norbert_Endoh_Datacom_Task1_Security_Breach_Impact_Report.pdf
+├── Norbert_Endoh_Datacom_Task2_Risk_Assessment.pdf
+└── Norbert_Endoh_Datacom_Cyber_Security_Operations_Certificate.pdf
 ```
 
 ---
